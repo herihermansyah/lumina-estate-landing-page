@@ -1,26 +1,14 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Brand color tokens for Lumina Estate */
+@theme {
+  --color-brand-primary: #EE8137;
+  --color-brand-peach: #FFBB91;
+  --color-brand-cream: #FFF2E2;
+  --color-brand-pink: #FF55A2;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Enable smooth scrolling for anchor navigation links */
+html {
+  scroll-behavior: smooth;
 }
