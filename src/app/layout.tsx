@@ -30,7 +30,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${poppins.variable} ${poppins.className} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-brand-peach">
+      <body className="min-h-full flex flex-col bg-linear-to-br from-brand-cream via-brand-peach/60 to-brand-pink/30">
         <SiteLayouts>{children}</SiteLayouts>
       </body>
     </html>
